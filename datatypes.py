@@ -1,0 +1,9 @@
+num=1
+print(type(num))
+s="4"
+print(type(s))
+print(type([1,2,3]))
+print(type("!"))
+print(type(1))
+print(type((1,2,3,4,5)))
+print(type({1,2,3,4,5,6}))
